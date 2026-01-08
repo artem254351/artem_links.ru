@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Мои ссылки</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(14px);
+      border-radius: 20px;
+      padding: 40px 30px;
+      width: 100%;
+      max-width: 380px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+    }
+
+    p {
+      color: #d0d7de;
+      margin-bottom: 28px;
+      font-size: 0.95rem;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .links a {
+      text-decoration: none;
+      color: #fff;
+      padding: 14px;
+      border-radius: 14px;
+      font-weight: 500;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .links a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .telegram { background: linear-gradient(135deg, #2aabee, #229ed9); }
+    .tiktok { background: linear-gradient(135deg, #000, #333); }
+    .instagram {
+      background: linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);
+    }
+    .youtube { background: linear-gradient(135deg, #ff0000, #cc0000); }
+    .roblox { background: linear-gradient(135deg, #111, #444); }
+    .sora { background: linear-gradient(135deg, #7c3aed, #4f46e5); }
+
+    footer {
+      margin-top: 24px;
+      font-size: 0.8rem;
+      color: #b6c2cc;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>Мои ссылки</h1>
+    <p>Все мои соцсети в одном месте</p>
+
+    <div class="links">
+      <a class="telegram" href="https://t.me/artem254a" target="_blank">Telegram</a>
+      <a class="tiktok" href="https://www.tiktok.com/@artem_shurok?_r=1&_t=ZS-92trQZQJwIe" target="_blank">TikTok</a>
+      <a class="instagram" href="https://www.instagram.com/artiom45922" target="_blank">Instagram</a>
+      <a class="youtube" href="https://youtube.com/channel/UCEZ7zTmlcVkQaqalYcnCaHA" target="_blank">YouTube</a>
+      <a class="roblox" href="https://www.roblox.com/share?code=df25a150b0ceea4fbed640a173911db5&type=Profile" target="_blank">Roblox</a>
+      <a class="sora" href="https://sora.chatgpt.com/profile/artem254" target="_blank">Sora AI</a>
+    </div>
+
+    <footer>© 2026</footer>
+  </div>
+</body>
+</html>
